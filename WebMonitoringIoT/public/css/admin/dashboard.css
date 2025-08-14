@@ -1,0 +1,46 @@
+.card-text {
+    font-size: 30px;
+    text-align: center;
+}
+
+.card-title {
+    text-align: center;
+}
+
+.row.justify-content-center {
+    margin-top: 8%;
+    margin-left: 10%;
+}
+
+.col-md-3 {
+    margin-left: 70px;
+}
+
+.card {
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    top: 25px;
+    right: 0;
+    width: 30px;
+    height: 60%;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.col-md-3:nth-child(1) .card::after {
+    background: linear-gradient(to bottom, #fee285, #ff5252);
+}
+
+.col-md-3:nth-child(2) .card::after {
+    background: linear-gradient(to bottom, #ff5252, #00bcd4);
+}
+
+.col-md-3:nth-child(3) .card::after {
+    background: linear-gradient(to bottom, #00bcd4, #4caf50);
+}

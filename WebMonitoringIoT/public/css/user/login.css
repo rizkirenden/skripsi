@@ -1,0 +1,22 @@
+body {
+    background-image: url("/img/backgrounduser.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    /* Menempatkan latar belakang di tengah */
+    background-attachment: fixed;
+    /* Memastikan latar belakang tetap saat menggulir */
+}
+
+.logo-container {
+    position: absolute;
+    top: 10px;
+    /* Sesuaikan dengan posisi yang diinginkan */
+    left: 5px;
+    /* Sesuaikan dengan posisi yang diinginkan */
+}
+
+/* Menjadikan logo warna putih */
+.logo-container img {
+    filter: brightness(0) invert(1);
+}

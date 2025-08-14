@@ -1,0 +1,69 @@
+body {
+    background-color: #191d3d;
+    padding-bottom: 56px;
+    /* Add bottom padding for fixed navbar */
+}
+
+.container {
+    width: 70%;
+    padding: 20px;
+    margin-top: 60px;
+    /* Add top margin to avoid overlap with logo */
+}
+
+.box {
+    padding: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 40px;
+}
+
+.box img {
+    width: 100px;
+    height: 70px;
+}
+
+.navbar-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0.1rem 1rem;
+    /* Adjust navbar padding */
+    height: 100%;
+    /* Adjust navbar height */
+    flex-grow: 1;
+    /* Allow the element to spread so it's centered */
+}
+
+.navbar-brand i {
+    font-size: 20px;
+    margin-bottom: 0.5rem;
+    /* Adjust icon margin */
+}
+
+.navbar-brand p {
+    font-size: 10px;
+    text-align: center;
+    margin: 0;
+    /* Remove default margin from paragraph */
+}
+
+.h1 {
+    text-align: center;
+    color: #ffffff;
+}
+
+.logo-container {
+    position: absolute;
+    top: 10px;
+    /* Adjust position as needed */
+    left: 5px;
+    /* Adjust position as needed */
+}
+
+/* Make the logo white */
+.logo-container img {
+    filter: brightness(0) invert(1);
+}

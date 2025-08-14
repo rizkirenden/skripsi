@@ -1,0 +1,77 @@
+/* CSS untuk latar belakang fullscreen dan logo di tengah */
+body,
+html {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    /* Menghindari scroll horizontal */
+}
+
+.bg-image {
+    background-image: url("/img/background.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    /* Tinggi sesuai dengan tinggi viewport */
+    width: 100vw;
+    /* Lebar sesuai dengan lebar viewport */
+    position: absolute;
+    right: -100vw;
+    /* Mulai dari luar layar kanan */
+    animation: slideInBg 7s forwards;
+    /* Animasi masuk dari kanan untuk latar belakang */
+}
+
+.logo {
+    max-width: 200px;
+    /* Ukuran logo default */
+    position: absolute;
+    left: 50%;
+    /* Posisi tengah horizontal */
+    top: 50%;
+    /* Posisi tengah vertikal */
+    transform: translate(-50%, -50%);
+    animation: slideInLogo 7s forwards;
+    /* Animasi masuk untuk logo */
+}
+
+/* Keyframes untuk animasi masuk dari kanan untuk latar belakang */
+@keyframes slideInBg {
+    from {
+        right: -100vw;
+        /* Mulai dari luar layar kanan */
+    }
+
+    to {
+        right: 0;
+        /* Akhir di posisi normal */
+    }
+}
+
+/* Keyframes untuk animasi masuk dari kanan untuk logo */
+@keyframes slideInLogo {
+    from {
+        left: -100vw;
+        /* Mulai dari luar layar kiri */
+    }
+
+    to {
+        left: 50%;
+        /* Akhir di posisi tengah horizontal */
+    }
+}
+
+/* Media queries untuk mengatur ukuran logo responsif */
+@media (max-width: 768px) {
+    .logo {
+        max-width: 150px;
+        /* Ubah ukuran logo menjadi lebih kecil untuk perangkat dengan lebar layar <= 768px */
+    }
+}
+
+@media (max-width: 576px) {
+    .logo {
+        max-width: 100px;
+        /* Ubah ukuran logo menjadi lebih kecil lagi untuk perangkat dengan lebar layar <= 576px */
+    }
+}

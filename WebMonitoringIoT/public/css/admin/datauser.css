@@ -1,0 +1,210 @@
+/* Positioning the table */
+.content {
+    margin-left: 225px;
+    /* Adjust this value based on your sidebar width */
+    margin-top: 100px;
+    margin-right: 10px;
+    /* Adjust this value as needed */
+}
+
+/* Container styles */
+.card-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    margin-bottom: 20px;
+    /* Menambahkan margin bawah antara elemen kartu */
+}
+
+.card {
+    /* background-image: url("path/to/card-image.jpg"); */
+    /* Ganti dengan path gambar kartu yang sesuai */
+    background-size: cover;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    border-radius: 30px;
+    /* Menambahkan garis pembatas bawah */
+    display: flex;
+    justify-content: space-between;
+    /* Mengatur jarak antara elemen-elemen */
+}
+
+/* Table row color alternation */
+.table tbody tr:nth-child(even) {
+    background-color: #191d3d;
+    color: #ffffff;
+}
+
+.table tbody tr:nth-child(odd) {
+    background-color: #26264f;
+    color: #ffffff;
+}
+
+/* Gaya tabel di dalam container */
+.container-table {
+    padding-bottom: 20px;
+    background-color: #191d3d;
+    /* Transparansi untuk latar belakang */
+    border-radius: 0px 0px 30px 30px;
+    overflow: auto;
+    /* Tambahkan scrollbar jika tabel terlalu besar */
+}
+
+.container-table thead th {
+    color: white;
+}
+
+.online,
+.offline,
+.api,
+.gas,
+.suhu,
+.cetak {
+    width: 69px;
+    text-align: center;
+    margin: 5px;
+    border-radius: 10px;
+    background-color: #191d3d;
+    color: #ffffff;
+    padding: 5px;
+    display: inline-block;
+    /* Change display to inline-block */
+    font-size: 13px;
+}
+
+.tambahdata {
+    margin-left: 225px;
+    padding: 5px;
+    text-align: center;
+    width: 125px;
+    background-color: #191d3d;
+    color: #ffffff;
+    border-radius: 10px;
+}
+
+/* Gaya untuk elemen tabel */
+.table-container {
+    background-color: #191d3d;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    /* Menambahkan margin atas */
+}
+
+/* Aturan khusus untuk teks "Online" dalam tabel */
+.table tbody td:nth-child(9) {
+    font-size: 16px;
+}
+
+.status {
+    margin-top: 7px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+    margin-right: 5px;
+    height: 27px;
+    width: auto;
+    text-align: center;
+    border-radius: 30px;
+    color: #1f9254;
+    /* Warna teks yang kontras dengan latar belakang */
+    display: flex;
+    /* Menggunakan flexbox */
+    align-items: center;
+    /* Meletakkan teks di tengah vertikal */
+    justify-content: center;
+    /* Meletakkan teks di tengah horizontal */
+    font-weight: bold;
+}
+
+/* Aturan tambahan untuk menghilangkan garis putih */
+.table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.table th,
+.table td {
+    border: none;
+    /* Menghilangkan border pada sel-sel tabel */
+    padding: 8px;
+    text-align: left;
+}
+
+/* Gaya untuk elemen "show" dan "entries" */
+.table-options {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.show {
+    margin-right: 10px;
+    color: #191d3d;
+    font-size: 13px;
+}
+
+.entries {
+    color: #191d3d;
+    margin-right: 10px;
+    font-size: 13px;
+}
+
+.showentries {
+    background-color: #191d3d;
+    color: #ffffff;
+    border-radius: 30px;
+    padding: 3px;
+}
+
+.search {
+    border-radius: 30px;
+    margin-right: 10px;
+}
+
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#prevPage,
+#nextPage,
+#currentPage {
+    margin: 0;
+}
+
+.btn {
+    color: #ffffff;
+    background-color: #191d3d;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+.page {
+    text-align: center;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-left: 30%;
+    margin-right: 30px;
+    border-radius: 10px;
+    color: #ffffff;
+    background-color: #624de3;
+    font-size: 13px;
+}
+
+.edit-link {
+    color: #624de3;
+    margin-right: 5px;
+    margin-left: 3px;
+    /* Warna biru untuk tautan edit */
+}
+
+.delete-link {
+    color: #a30d11;
+    /* Warna merah untuk tautan delete */
+}
